@@ -1,0 +1,33 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDE & Editor folders
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+# SQLite database files (auto-generated and seeded on startup)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Test results & logs
+TestResults/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
